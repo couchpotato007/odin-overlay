@@ -376,9 +376,9 @@
       ]
     },
     "nightly": {
-      "version": "0-unstable-2026-11-20",
-      "rev": "c42a7c9d5c6dcd5e40741c40e369dc4d5fd40aac",
-      "hash": "sha256-eZvawKdChxadGtUoiZrffptWaLsrGKFP9zZL5QZlX+s=",
+      "version": "0-unstable-2026-11-22",
+      "rev": "073cbfe219a0c30da8f519c58ab6dde8fb5d32c8",
+      "hash": "sha256-mTpymp7sqaVIDT/f7FU7ZaA7duvXyCzUEzuNfluYhAE=",
       "llvm": [
         22,
         21,
@@ -396,9 +396,9 @@
       "hash": "sha256-D4Dpg9dQXb27zivEsgg/sjukfcfLaZC7XpCpNMMZoe8="
     },
     "nightly": {
-      "version": "0-unstable-2026-11-21",
-      "rev": "50b13fae0619511a9f50dddf4a57febaf2873b01",
-      "hash": "sha256-SelXquZvMeuxcJlSP9E+EnYWzzQM92b7wt6M5hTVC6s="
+      "version": "0-unstable-2026-11-22",
+      "rev": "459ffb7e83196d46db85beec6902c2453f277f3f",
+      "hash": "sha256-eyB7WtcOL4KdWEObaLrWSOGzwoIacq3/scoUEsymfsA="
     }
   }
 }
