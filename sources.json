@@ -376,9 +376,9 @@
       ]
     },
     "nightly": {
-      "version": "0-unstable-2026-11-22",
-      "rev": "073cbfe219a0c30da8f519c58ab6dde8fb5d32c8",
-      "hash": "sha256-mTpymp7sqaVIDT/f7FU7ZaA7duvXyCzUEzuNfluYhAE=",
+      "version": "0-unstable-2026-11-23",
+      "rev": "fb944c5e32a029c6c1681c5ac0301552321088b9",
+      "hash": "sha256-la8JSEX/QJ8F7Sqh5Y9Q0mUoBGMUJvGAJwyULlBNhc8=",
       "llvm": [
         22,
         21,
