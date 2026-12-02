@@ -375,10 +375,23 @@
         17
       ]
     },
+    "dev-2026-12": {
+      "version": "dev-2026-12",
+      "rev": "dev-2026-12",
+      "hash": "sha256-vtEJDHyL4KaWIBpb34ASsuxYTCMrytqBqAgBq4C8IRc=",
+      "llvm": [
+        22,
+        21,
+        20,
+        19,
+        18,
+        17
+      ]
+    },
     "nightly": {
-      "version": "0-unstable-2026-12-01",
-      "rev": "28be78802ee4a6d4a1850fb9507f14b0215b7f06",
-      "hash": "sha256-x955i2CXuCsTaOeEptMmol0EU7sqcz32KYe7xuhVUkU=",
+      "version": "0-unstable-2026-12-02",
+      "rev": "1bfb5770c7426e187ed20af32f184d0363142357",
+      "hash": "sha256-zlNd13UkPO3x/KOtNHXUyeiO46wTvJ9eqBpSHJ9x1XM=",
       "llvm": [
         22,
         21,
