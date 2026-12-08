@@ -389,9 +389,9 @@
       ]
     },
     "nightly": {
-      "version": "0-unstable-2026-12-03",
-      "rev": "22cc05c7a5674aadeebbd02d2bc8d2e2959c4c88",
-      "hash": "sha256-9fCevk0+pQFEORUqWglSAUbHimaI5GkoASgXS8iqImE=",
+      "version": "0-unstable-2026-12-07",
+      "rev": "9f903a923be07c2439f9d44baa8a9da82c21289a",
+      "hash": "sha256-jETpKD/18GE+8SSwkFiZfN5WWU/0+vJDPk5OzaXNWSU=",
       "llvm": [
         22,
         21,
@@ -404,14 +404,14 @@
   },
   "ols": {
     "stable": {
-      "version": "dev-2026-11",
-      "rev": "dev-2026-11",
-      "hash": "sha256-D4Dpg9dQXb27zivEsgg/sjukfcfLaZC7XpCpNMMZoe8="
+      "version": "dev-2026-12",
+      "rev": "dev-2026-12",
+      "hash": "sha256-sJmmpjAgw2+W3uBAcfOXyqaNmBX/vMIRmFdh3HkwJAM="
     },
     "nightly": {
-      "version": "0-unstable-2026-11-29",
-      "rev": "d2d09b5ee6f0d1adcce8790a2614aeb2aa885fb6",
-      "hash": "sha256-sJmmpjAgw2+W3uBAcfOXyqaNmBX/vMIRmFdh3HkwJAM="
+      "version": "0-unstable-2026-12-07",
+      "rev": "3a70b7b9e435d5d12e0ee4292588487586caddd0",
+      "hash": "sha256-vBblAzzZTN1rlgOyLQ/+iA2vNvvF1fgLFcRjuEEsHHM="
     }
   }
 }
